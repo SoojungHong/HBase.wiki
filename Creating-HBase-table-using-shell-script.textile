@@ -1,0 +1,6 @@
+reference : 
+[1] creating Hbase table using command 
+http://archive.cloudera.com/cdh5/cdh/5/hbase-0.98.6-cdh5.2.0/book/ch04s04.html
+
+[2] using JavaScript to call REST API
+https://stackoverflow.com/questions/37412508/using-javascript-to-call-a-rest-api
